@@ -171,4 +171,4 @@ node scripts/eval_beats.mjs <歌曲目录> <参考结果.json> beatthis   # 节�
 
 ## 开源协议
 
-（见 [LICENSE](LICENSE)）。第三方模型与资源的许可在 [NOTICE](NOTICE) 中逐项说明——尤其注意 `assets/avatars/` 中 VRM 模型各自的授权条款，公开分发或商用前请自行确认。
+MITNC-1.0（见 [LICENSE](LICENSE)）。第三方模型与资源的许可在 [NOTICE](NOTICE) 中逐项说明——尤其注意 `assets/avatars/` 中 VRM 模型各自的授权条款，公开分发或商用前请自行确认。
